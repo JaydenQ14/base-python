@@ -1,0 +1,6 @@
+num1 = int(input("wat is de eerste nummer? "))
+num2 = int(input("wat is de tweede nummer? "))
+print(f"{num1 + num2}")
+print(f"{num1 - num2}")
+print(f"{num1 * num2}")
+print(f"{num1 / num2}")
