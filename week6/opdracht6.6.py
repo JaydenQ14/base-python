@@ -14,6 +14,3 @@ klanten = [
     Klant(4, "Thishan", "0600272633"),
     Klant(5, "Bhishan", "06993744502"),
 ]
-
-for klant in klanten:
-    klant.info()
