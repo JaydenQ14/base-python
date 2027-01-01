@@ -1,4 +1,4 @@
 try:
-    getal = int(input())
+    getal = float(input())
     print(getal)
 except ValueError: print("dit is geen geldig getal")
